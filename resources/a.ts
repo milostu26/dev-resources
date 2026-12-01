@@ -324,6 +324,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'aiMakeVideo',
+        description:
+            'AI video and image studio: start from a trending photo template or generate clips with Kling, Seedance and Veo, then upscale, lip sync and remove backgrounds in the browser.',
+        categories: ['AI', 'Video'],
+        url: 'https://aimakevideo.com',
+        keywords: ['ai video', 'video generator', 'text to video', 'image to video', 'photo template'],
+    },
+    {
         name: 'AIRewards',
         description:
             'AI-native ad network for developers. Earn from one sponsored line inside ChatGPT, Claude, Gemini, Grok and coding tools like Claude Code and Cursor.',
